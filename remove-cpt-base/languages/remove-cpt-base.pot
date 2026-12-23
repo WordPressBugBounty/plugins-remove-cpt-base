@@ -1,0 +1,41 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Remove CPT base\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 10:12+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: remove-cpt-base\n"
+
+#: remove-cpt-base.php:110
+msgid "Edit the other one"
+msgstr ""
+
+#: remove-cpt-base.php:45 remove-cpt-base.php:46
+msgid "Remove CPT base"
+msgstr ""
+
+#: remove-cpt-base.php:360
+msgid "Remove base slug from url for these custom post types:"
+msgstr ""
+
+#: remove-cpt-base.php:400
+msgid "Save"
+msgstr ""
+
+#: remove-cpt-base.php:55
+msgid "Settings"
+msgstr ""
+
+#: remove-cpt-base.php:376
+msgid "Settings saved."
+msgstr ""
+
+#: remove-cpt-base.php:105
+msgid "Visitors can't see \"%1$s\" (%2$s), because its URL is used by this content. Please change the slug of one of them."
+msgstr ""
+
+#: remove-cpt-base.php:103
+msgid "Visitors can't see this content, because its URL is already used by \"%1$s\" (%2$s). Please change the slug of one of them."
+msgstr ""

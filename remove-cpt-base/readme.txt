@@ -2,10 +2,10 @@
 Contributors: kubiq
 Donate link: https://www.paypal.me/jakubnovaksl
 Tags: permalink, custom post type, base, slug, remove
-Requires at least: 3.0
+Requires at least: 4.7
 Requires PHP: 5.6
-Tested up to: 6.9
-Stable tag: 6.7
+Tested up to: 7.2
+Stable tag: 6.8
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -18,11 +18,12 @@ Remove custom post type base slug from url
 <ul>
 	<li>possibility to select specific custom post type(s)</li>
 	<li>auto redirect old slugs to no-base slugs</li>
+	<li>warning in the editor when the same URL is used by another post</li>
 </ul>
 
 ### Yoast SEO specifics
 
-If you're using Yoast SEO plugin, after you change something in the Remove CPT base plugin, you should deactivate Yoast SEO and activate it back again to refresh its yoast_indexable database table, so it will generate correct og:url, canonical url and JSON-LD urls.
+Yoast SEO keeps permalinks in its own database table. They are refreshed automatically after you change settings of this plugin, so og:url, canonical url and JSON-LD urls are correct.
 
 == Installation ==
 
@@ -30,6 +31,26 @@ If you're using Yoast SEO plugin, after you change something in the Remove CPT b
 2. Activate the plugin through the 'Plugins' menu in WordPress
 
 == Changelog ==
+
+= 6.8 =
+* tested on WP 7.2
+* fixed PHP fatal error when plain permalinks are used
+* fixed endless redirects for slugs with special characters (e.g. cyrillic)
+* fixed 404 when permalink structure has a prefix (e.g. /blog/%postname%/)
+* fixed 404 for paginated posts and comments when CPT is using custom slug
+* fixed CPT posts hidden by media file or not published page with the same slug
+* fixed broken permalink of a child post with the same slug as CPT base
+* fixed broken permalinks for CPTs without rewrite
+* query string (e.g. utm parameters) is preserved when old URL is redirected
+* removed alternation option, it had no effect anymore, children work also without it
+* new warning in the editor when the same URL is used by another post
+* Yoast SEO permalinks are refreshed automatically after settings are changed
+* fixed CPT post hidden by post or page with the same slug but different URL (e.g. different language)
+* fixed 404 for Custom Post Type Permalinks plugin when CPT is using custom slug
+* tested with custom endpoints, Polylang, WPML, Custom Post Type Permalinks and Yoast SEO
+* fixed issues reported by Plugin Check
+* post types without own URLs are not listed in the settings
+* text domain changed to `remove-cpt-base` so translations from WordPress.org can be used
 
 = 6.7 =
 * tested on WP 6.9
